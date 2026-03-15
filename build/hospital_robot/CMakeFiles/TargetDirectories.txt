@@ -1,0 +1,9 @@
+/home/salah/hospital_robot_ws/build/hospital_robot/CMakeFiles/uninstall.dir
+/home/salah/hospital_robot_ws/build/hospital_robot/CMakeFiles/hospital_robot_uninstall.dir
+/home/salah/hospital_robot_ws/build/hospital_robot/CMakeFiles/test.dir
+/home/salah/hospital_robot_ws/build/hospital_robot/CMakeFiles/edit_cache.dir
+/home/salah/hospital_robot_ws/build/hospital_robot/CMakeFiles/rebuild_cache.dir
+/home/salah/hospital_robot_ws/build/hospital_robot/CMakeFiles/list_install_components.dir
+/home/salah/hospital_robot_ws/build/hospital_robot/CMakeFiles/install.dir
+/home/salah/hospital_robot_ws/build/hospital_robot/CMakeFiles/install/local.dir
+/home/salah/hospital_robot_ws/build/hospital_robot/CMakeFiles/install/strip.dir

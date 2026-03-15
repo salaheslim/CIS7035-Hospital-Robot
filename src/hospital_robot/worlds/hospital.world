@@ -1,0 +1,249 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <world name="hospital">
+    <include><uri>model://ground_plane</uri></include>
+    <include><uri>model://sun</uri></include>
+
+    <!-- OUTER WALLS -->
+    <model name="wall_north"><static>true</static><link name="link"><collision name="c"><geometry><box><size>24 0.2 1.5</size></box></geometry></collision><visual name="v"><geometry><box><size>24 0.2 1.5</size></box></geometry><material><ambient>0.95 0.95 0.95 1</ambient></material></visual></link><pose>0 8 0.75 0 0 0</pose></model>
+    <model name="wall_south"><static>true</static><link name="link"><collision name="c"><geometry><box><size>24 0.2 1.5</size></box></geometry></collision><visual name="v"><geometry><box><size>24 0.2 1.5</size></box></geometry><material><ambient>0.95 0.95 0.95 1</ambient></material></visual></link><pose>0 -8 0.75 0 0 0</pose></model>
+    <model name="wall_east"><static>true</static><link name="link"><collision name="c"><geometry><box><size>0.2 16.4 1.5</size></box></geometry></collision><visual name="v"><geometry><box><size>0.2 16.4 1.5</size></box></geometry><material><ambient>0.95 0.95 0.95 1</ambient></material></visual></link><pose>12 0 0.75 0 0 0</pose></model>
+    <model name="wall_west"><static>true</static><link name="link"><collision name="c"><geometry><box><size>0.2 16.4 1.5</size></box></geometry></collision><visual name="v"><geometry><box><size>0.2 16.4 1.5</size></box></geometry><material><ambient>0.95 0.95 0.95 1</ambient></material></visual></link><pose>-12 0 0.75 0 0 0</pose></model>
+
+    <!-- TOP CORRIDOR WALL with doorways -->
+    <model name="tw1"><static>true</static><link name="link"><collision name="c"><geometry><box><size>2.5 0.2 1.5</size></box></geometry></collision><visual name="v"><geometry><box><size>2.5 0.2 1.5</size></box></geometry><material><ambient>0.95 0.95 0.95 1</ambient></material></visual></link><pose>-10.75 2.5 0.75 0 0 0</pose></model>
+    <model name="tw2"><static>true</static><link name="link"><collision name="c"><geometry><box><size>4.5 0.2 1.5</size></box></geometry></collision><visual name="v"><geometry><box><size>4.5 0.2 1.5</size></box></geometry><material><ambient>0.95 0.95 0.95 1</ambient></material></visual></link><pose>-5.75 2.5 0.75 0 0 0</pose></model>
+    <model name="tw3"><static>true</static><link name="link"><collision name="c"><geometry><box><size>4.5 0.2 1.5</size></box></geometry></collision><visual name="v"><geometry><box><size>4.5 0.2 1.5</size></box></geometry><material><ambient>0.95 0.95 0.95 1</ambient></material></visual></link><pose>1.75 2.5 0.75 0 0 0</pose></model>
+    <model name="tw4"><static>true</static><link name="link"><collision name="c"><geometry><box><size>5.0 0.2 1.5</size></box></geometry></collision><visual name="v"><geometry><box><size>4.0 0.2 1.5</size></box></geometry><material><ambient>0.95 0.95 0.95 1</ambient></material></visual></link><pose>10.0 2.5 0.75 0 0 0</pose></model>
+
+    <!-- BOTTOM CORRIDOR WALL with doorways -->
+    <model name="bw1"><static>true</static><link name="link"><collision name="c"><geometry><box><size>2.5 0.2 1.5</size></box></geometry></collision><visual name="v"><geometry><box><size>2.5 0.2 1.5</size></box></geometry><material><ambient>0.95 0.95 0.95 1</ambient></material></visual></link><pose>-10.75 -2.5 0.75 0 0 0</pose></model>
+    <model name="bw2"><static>true</static><link name="link"><collision name="c"><geometry><box><size>4.5 0.2 1.5</size></box></geometry></collision><visual name="v"><geometry><box><size>4.5 0.2 1.5</size></box></geometry><material><ambient>0.95 0.95 0.95 1</ambient></material></visual></link><pose>-5.75 -2.5 0.75 0 0 0</pose></model>
+    <model name="bw3"><static>true</static><link name="link"><collision name="c"><geometry><box><size>4.5 0.2 1.5</size></box></geometry></collision><visual name="v"><geometry><box><size>4.5 0.2 1.5</size></box></geometry><material><ambient>0.95 0.95 0.95 1</ambient></material></visual></link><pose>1.75 -2.5 0.75 0 0 0</pose></model>
+    <model name="bw4"><static>true</static><link name="link"><collision name="c"><geometry><box><size>5.0 0.2 1.5</size></box></geometry></collision><visual name="v"><geometry><box><size>5.0 0.2 1.5</size></box></geometry><material><ambient>0.95 0.95 0.95 1</ambient></material></visual></link><pose>10.0 -2.5 0.75 0 0 0</pose></model>
+
+    <!-- VERTICAL ROOM DIVIDERS -->
+    <model name="vt1"><static>true</static><link name="link"><collision name="c"><geometry><box><size>0.2 5.5 1.5</size></box></geometry></collision><visual name="v"><geometry><box><size>0.2 5.5 1.5</size></box></geometry><material><ambient>0.95 0.95 0.95 1</ambient></material></visual></link><pose>-8.0 5.25 0.75 0 0 0</pose></model>
+    <model name="vt2"><static>true</static><link name="link"><collision name="c"><geometry><box><size>0.2 5.5 1.5</size></box></geometry></collision><visual name="v"><geometry><box><size>0.2 5.5 1.5</size></box></geometry><material><ambient>0.95 0.95 0.95 1</ambient></material></visual></link><pose>-1.0 5.25 0.75 0 0 0</pose></model>
+    <model name="vt3"><static>true</static><link name="link"><collision name="c"><geometry><box><size>0.2 5.5 1.5</size></box></geometry></collision><visual name="v"><geometry><box><size>0.2 5.5 1.5</size></box></geometry><material><ambient>0.95 0.95 0.95 1</ambient></material></visual></link><pose>6.0 5.25 0.75 0 0 0</pose></model>
+    <model name="vb1"><static>true</static><link name="link"><collision name="c"><geometry><box><size>0.2 5.5 1.5</size></box></geometry></collision><visual name="v"><geometry><box><size>0.2 5.5 1.5</size></box></geometry><material><ambient>0.95 0.95 0.95 1</ambient></material></visual></link><pose>-8.0 -5.25 0.75 0 0 0</pose></model>
+    <model name="vb2"><static>true</static><link name="link"><collision name="c"><geometry><box><size>0.2 5.5 1.5</size></box></geometry></collision><visual name="v"><geometry><box><size>0.2 5.5 1.5</size></box></geometry><material><ambient>0.95 0.95 0.95 1</ambient></material></visual></link><pose>-1.0 -5.25 0.75 0 0 0</pose></model>
+    <model name="vb3"><static>true</static><link name="link"><collision name="c"><geometry><box><size>0.2 5.5 1.5</size></box></geometry></collision><visual name="v"><geometry><box><size>0.2 5.5 1.5</size></box></geometry><material><ambient>0.95 0.95 0.95 1</ambient></material></visual></link><pose>6.0 -5.25 0.75 0 0 0</pose></model>
+
+    <!-- NURSE DESK in corridor (west end) -->
+
+    <!-- ============ TOP-LEFT: PHARMACY ============ -->
+    <!-- 2 shelves near north wall -->
+    <include>
+      <uri>model://StorageRack</uri>
+      <name>pharma_rack1</name>
+      <pose>-11.0 7.3 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://StorageRack</uri>
+      <name>pharma_rack2</name>
+      <pose>-9.2 7.3 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://SurgicalTrolleyMed</uri>
+      <name>med_trolley1</name>
+      <pose>-10.0 4.8 0 0 0 0</pose>
+    </include>
+
+    <!-- ============ TOP-CENTRE: WARD A ============ -->
+    <!-- 2 beds centred in room (room x: -8 to -1), beds near north wall with 1m gap -->
+    <include>
+      <uri>model://TrolleyBedPatient</uri>
+      <name>bed1</name>
+      <pose>-6.5 7.0 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://TrolleyBedPatient</uri>
+      <name>bed2</name>
+      <pose>-3.5 7.0 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://IVStand</uri>
+      <name>iv1</name>
+      <pose>-6.5 5.5 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://IVStand</uri>
+      <name>iv2</name>
+      <pose>-3.5 5.5 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://BedsideTable</uri>
+      <name>bedside1</name>
+      <pose>-5.0 7.0 0 0 0 0</pose>
+    </include>
+
+    <!-- ============ TOP-RIGHT: WARD B ============ -->
+    <!-- room x: -1 to 12, 2 beds near north wall with 1m gap -->
+    <include>
+      <uri>model://TrolleyBedPatient</uri>
+      <name>bed3</name>
+      <pose>2.5 7.0 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://TrolleyBedPatient</uri>
+      <name>bed4</name>
+      <pose>6.0 7.0 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://IVStand</uri>
+      <name>iv3</name>
+      <pose>2.5 5.5 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://IVStand</uri>
+      <name>iv4</name>
+      <pose>6.0 5.5 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://BedsideTable</uri>
+      <name>bedside2</name>
+      <pose>4.2 7.0 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://BloodPressureMonitor</uri>
+      <name>bp1</name>
+      <pose>9.5 6.0 0 0 0 0</pose>
+    </include>
+
+    <!-- ============ BOTTOM-LEFT: STORAGE ============ -->
+    <include>
+      <uri>model://StorageRackCovered</uri>
+      <name>storage1</name>
+      <pose>-11.0 -3.8 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://StorageRackCovered</uri>
+      <name>storage2</name>
+      <pose>-11.0 -6.0 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://cardboard_box</uri>
+      <name>cbox1</name>
+      <pose>-9.5 -7.3 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://cardboard_box</uri>
+      <name>cbox2</name>
+      <pose>-8.8 -7.3 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://MopCart3</uri>
+      <name>mop</name>
+      <pose>-9.5 -3.2 0 0 0 0</pose>
+    </include>
+
+    <!-- ============ BOTTOM-CENTRE: TREATMENT ROOM ============ -->
+    <include>
+      <uri>model://XRayMachine</uri>
+      <name>xray</name>
+      <pose>-6.5 -7.0 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://AnesthesiaMachine</uri>
+      <name>anesthesia</name>
+      <pose>-2.0 -7.0 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://InstrumentCart1</uri>
+      <name>inst_cart1</name>
+      <pose>-6.5 -4.8 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://InstrumentCart2</uri>
+      <name>inst_cart2</name>
+      <pose>-2.0 -4.8 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://TrolleyBedPatient</uri>
+      <name>treatment_bed</name>
+      <pose>-4.5 -6.0 0 0 0 0</pose>
+    </include>
+
+    <!-- ============ BOTTOM-RIGHT: WARD C ============ -->
+    <!-- room x: -1 to 12, 2 beds near south wall with 1m gap -->
+    <include>
+      <uri>model://TrolleyBedPatient</uri>
+      <name>bed5</name>
+      <pose>2.5 -7.0 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://TrolleyBedPatient</uri>
+      <name>bed6</name>
+      <pose>6.0 -7.0 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://IVStand</uri>
+      <name>iv5</name>
+      <pose>2.5 -5.5 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://IVStand</uri>
+      <name>iv6</name>
+      <pose>6.0 -5.5 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://BedsideTable</uri>
+      <name>bedside3</name>
+      <pose>4.2 -7.0 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://Scrubs</uri>
+      <name>nurse2</name>
+      <pose>9.5 -5.5 0 0 0 3.14</pose>
+    </include>
+    <include>
+      <uri>model://BloodPressureMonitor</uri>
+      <name>bp2</name>
+      <pose>9.5 -3.5 0 0 0 0</pose>
+    </include>
+
+    <!-- CORRIDOR items -->
+    <include>
+      <uri>model://PatientWheelChair</uri>
+      <name>wheelchair</name>
+      <pose>-5.0 1.2 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://ParkingTrolleyMin</uri>
+      <name>trolley1</name>
+      <pose>3.0 -1.2 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://aws_robomaker_hospital_hospitalsign_01</uri>
+      <name>sign1</name>
+      <pose>-7.8 1.8 0 0 0 0</pose>
+    </include>
+
+
+    <!-- Extra bed bottom-centre treatment room -->
+    <include>
+      <uri>model://TrolleyBedPatient</uri>
+      <name>bed_extra1</name>
+      <pose>-6.5 -6.5 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://IVStand</uri>
+      <name>iv_extra1</name>
+      <pose>-6.5 -5.0 0 0 0 0</pose>
+    </include>
+
+    <!-- Extra bed bottom-right ward -->
+    <include>
+      <uri>model://TrolleyBedPatient</uri>
+      <name>bed_extra2</name>
+      <pose>9.5 -7.0 0 0 0 0</pose>
+    </include>
+    <include>
+      <uri>model://IVStand</uri>
+      <name>iv_extra2</name>
+      <pose>9.5 -5.5 0 0 0 0</pose>
+    </include>
+
+  </world>
+</sdf>

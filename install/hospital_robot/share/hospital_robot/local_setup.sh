@@ -1,0 +1,1 @@
+/home/salah/hospital_robot_ws/build/hospital_robot/ament_cmake_environment_hooks/local_setup.sh

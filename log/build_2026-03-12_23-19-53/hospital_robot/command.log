@@ -1,0 +1,6 @@
+Invoking command in '/home/salah/hospital_robot_ws/build/hospital_robot': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/salah/hospital_robot_ws/src/hospital_robot -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/salah/hospital_robot_ws/install/hospital_robot
+Invoked command in '/home/salah/hospital_robot_ws/build/hospital_robot' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/salah/hospital_robot_ws/src/hospital_robot -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/salah/hospital_robot_ws/install/hospital_robot
+Invoking command in '/home/salah/hospital_robot_ws/build/hospital_robot': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/salah/hospital_robot_ws/build/hospital_robot -- -j16 -l16
+Invoked command in '/home/salah/hospital_robot_ws/build/hospital_robot' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/salah/hospital_robot_ws/build/hospital_robot -- -j16 -l16
+Invoking command in '/home/salah/hospital_robot_ws/build/hospital_robot': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/salah/hospital_robot_ws/build/hospital_robot
+Invoked command in '/home/salah/hospital_robot_ws/build/hospital_robot' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/salah/hospital_robot_ws/build/hospital_robot
